@@ -1,0 +1,2 @@
+# esgtrackr---comprehensive-esg-compliance-platform-for-smes
+ESGTrackr is a B2B web platform tailored for European SMEs to manage and comply with ESG regulations seamlessly. With a focus on user-friendly dashboards and smart integrations, it provides tools to track sustainability metrics, generate reports, and create essential policy documents, positioning SMEs to thrive in a regulation-driven market.
